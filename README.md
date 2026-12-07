@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/2403A51373/leethub/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/2403A51373/leethub/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/2403A51373/leethub/tree/master/0039-combination-sum) |
+| [0053-maximum-subarray](https://github.com/2403A51373/leethub/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/2403A51373/leethub/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/2403A51373/leethub/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/2403A51373/leethub/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/2403A51373/leethub/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/2403A51373/leethub/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/2403A51373/leethub/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0240-search-a-2d-matrix-ii](https://github.com/2403A51373/leethub/tree/master/0240-search-a-2d-matrix-ii) |
 ## Enumeration
@@ -366,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/2403A51373/leethub/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/2403A51373/leethub/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/2403A51373/leethub/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/2403A51373/leethub/tree/master/0198-house-robber) |
 | [0494-target-sum](https://github.com/2403A51373/leethub/tree/master/0494-target-sum) |

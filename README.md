@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/2403A51373/leethub/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/2403A51373/leethub/tree/master/0079-word-search) |
 | [0171-excel-sheet-column-number](https://github.com/2403A51373/leethub/tree/master/0171-excel-sheet-column-number) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/2403A51373/leethub/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/2403A51373/leethub/tree/master/0443-string-compression) |
 | [0844-backspace-string-compare](https://github.com/2403A51373/leethub/tree/master/0844-backspace-string-compare) |
 | [0917-reverse-only-letters](https://github.com/2403A51373/leethub/tree/master/0917-reverse-only-letters) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/2403A51373/leethub/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0160-intersection-of-two-linked-lists](https://github.com/2403A51373/leethub/tree/master/0160-intersection-of-two-linked-lists) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/2403A51373/leethub/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/2403A51373/leethub/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/2403A51373/leethub/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0997-find-the-town-judge](https://github.com/2403A51373/leethub/tree/master/0997-find-the-town-judge) |
 | [2367-number-of-arithmetic-triplets](https://github.com/2403A51373/leethub/tree/master/2367-number-of-arithmetic-triplets) |
@@ -445,6 +447,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0438-find-all-anagrams-in-a-string](https://github.com/2403A51373/leethub/tree/master/0438-find-all-anagrams-in-a-string) |
 | [3364-minimum-positive-sum-subarray](https://github.com/2403A51373/leethub/tree/master/3364-minimum-positive-sum-subarray) |
 ## Prefix Sum
 |  |

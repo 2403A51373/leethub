@@ -14,14 +14,15 @@
  * }
  */
 class Solution {
-    int sum = 0;
+    int s = 0;
+    void sum(TreeNode root , int l , int h){
+        if(root == null){ return;}
+        if(root.val <= h && root.val >= l){    s = s + root.val;    }
+        sum(root.left , l  , h);
+        sum(root.right , l , h);
+    }
     public int rangeSumBST(TreeNode root, int low, int high) {
-        if(root == null){ return 0;}
-        int sum = 0;
-        if (root.val >= low && root.val <= high) {    sum += root.val;    }
-        if (root.val > low) {    sum += rangeSumBST(root.left, low, high);    }
-        if (root.val < high) {    sum += rangeSumBST(root.right, low, high);    }
-        return sum;
-
+        sum(root , low , high);
+        return s;
     }
 }

@@ -1,21 +1,21 @@
 class Solution {
-    public void fun(List<List<Integer>> rooms , boolean vis [] , int s ){
+    void dfs(List<List<Integer>> rooms , int s , boolean vis []){
         if(vis[s]){return;}
         vis[s] = true;
         for(int i : rooms.get(s)){
-            fun(rooms,vis,i);
+            if(!vis[i]){    dfs(rooms, i ,vis);    }
         }
     }
     public boolean canVisitAllRooms(List<List<Integer>> rooms) {
-        //List<Integer> al = new ArrayList<>();
-        if(rooms.size() == 0){return false;}
-        boolean vis [] = new boolean [rooms.size()];
-        fun(rooms , vis , 0);
-        for(int i = 0 ; i < vis.length ; i++){
-            if(vis[i] == false){
-                return false;
+        int c = 0;
+        boolean vis [] = new boolean[rooms.size()];
+        for(int i = 0 ; i < rooms.size() ; i++){
+            if(!vis[i]){
+                c++;
+                dfs(rooms,i,vis);
             }
         }
+        if(c > 1){ return false;}
         return true;
     }
 }

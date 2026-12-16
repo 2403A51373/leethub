@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/2403A51373/leethub/tree/master/0922-sort-array-by-parity-ii) |
 | [0946-validate-stack-sequences](https://github.com/2403A51373/leethub/tree/master/0946-validate-stack-sequences) |
 | [0977-squares-of-a-sorted-array](https://github.com/2403A51373/leethub/tree/master/0977-squares-of-a-sorted-array) |
+| [0994-rotting-oranges](https://github.com/2403A51373/leethub/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/2403A51373/leethub/tree/master/0997-find-the-town-judge) |
 | [1046-last-stone-weight](https://github.com/2403A51373/leethub/tree/master/1046-last-stone-weight) |
 | [1089-duplicate-zeros](https://github.com/2403A51373/leethub/tree/master/1089-duplicate-zeros) |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/2403A51373/leethub/tree/master/0240-search-a-2d-matrix-ii) |
 | [0695-max-area-of-island](https://github.com/2403A51373/leethub/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/2403A51373/leethub/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/2403A51373/leethub/tree/master/0994-rotting-oranges) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/2403A51373/leethub/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/2403A51373/leethub/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1905-count-sub-islands](https://github.com/2403A51373/leethub/tree/master/1905-count-sub-islands) |
@@ -385,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/2403A51373/leethub/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/2403A51373/leethub/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/2403A51373/leethub/tree/master/0841-keys-and-rooms) |
+| [0994-rotting-oranges](https://github.com/2403A51373/leethub/tree/master/0994-rotting-oranges) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/2403A51373/leethub/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1609-even-odd-tree](https://github.com/2403A51373/leethub/tree/master/1609-even-odd-tree) |
 | [1905-count-sub-islands](https://github.com/2403A51373/leethub/tree/master/1905-count-sub-islands) |

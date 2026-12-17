@@ -1,17 +1,15 @@
 class Solution {
-    public int timeRequiredToBuy(int[] tickets, int k) {
+    public int timeRequiredToBuy(int[] arr, int k) {
         Queue<Integer> q = new LinkedList<>();
-        int c = 0;
-        int p = k;
-        for (int i = 0; i < tickets.length; i++) {    q.add(tickets[i]);    }
-        while (!q.isEmpty()) {
-            int cur = q.poll() - 1;
-            c++;
-            if (cur == 0 && p == 0) {    return c;    }
-            if (cur > 0) {    q.add(cur);    }
-            if (p == 0) {    p = q.size() - 1;    }
-            else {    p--;    }
-        } 
-        return c;
+        int t = 0;
+        for(int i = 0 ; i < arr.length ; i ++){ q.add(i); }
+        while(!q.isEmpty()){
+            int id = q.poll();
+            arr[id] = arr[id] - 1;
+            if(arr[id] > 0){    q.add(id);  }
+            t++;
+            if(id == k && arr[id] == 0){return t;}
+        }
+        return t;
     }
 }

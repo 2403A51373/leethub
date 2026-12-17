@@ -5,10 +5,14 @@ class Solution {
         for(int i : nums){
             hm.put(i , hm.getOrDefault(i,0)+1);
         }
-        List<Integer> l = new ArrayList<>(hm.keySet());
-        l.sort((a,b)-> hm.get(b) - hm.get(a));
-        for(int i = 0;  i < k ; i++){
-            ans[i] = l.get(i);
+        PriorityQueue<Integer> pq = new PriorityQueue((a,b) -> hm.get(b) - hm.get(a));
+        for(int i : hm.keySet()){
+            pq.add(i);
+        }
+        int j = 0;
+        while(k!=0){
+            ans[j] = pq.poll();
+            j++;k--;
         }
         return ans;
 

@@ -387,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/2403A51373/leethub/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/2403A51373/leethub/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/2403A51373/leethub/tree/master/0797-all-paths-from-source-to-target) |
+| [0802-find-eventual-safe-states](https://github.com/2403A51373/leethub/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/2403A51373/leethub/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/2403A51373/leethub/tree/master/0938-range-sum-of-bst) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/2403A51373/leethub/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -417,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/2403A51373/leethub/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/2403A51373/leethub/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/2403A51373/leethub/tree/master/0797-all-paths-from-source-to-target) |
+| [0802-find-eventual-safe-states](https://github.com/2403A51373/leethub/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/2403A51373/leethub/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/2403A51373/leethub/tree/master/0994-rotting-oranges) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/2403A51373/leethub/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -429,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/2403A51373/leethub/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/2403A51373/leethub/tree/master/0547-number-of-provinces) |
 | [0797-all-paths-from-source-to-target](https://github.com/2403A51373/leethub/tree/master/0797-all-paths-from-source-to-target) |
+| [0802-find-eventual-safe-states](https://github.com/2403A51373/leethub/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/2403A51373/leethub/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/2403A51373/leethub/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/2403A51373/leethub/tree/master/1791-find-center-of-star-graph) |
@@ -569,4 +572,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/2403A51373/leethub/tree/master/0207-course-schedule) |
+| [0802-find-eventual-safe-states](https://github.com/2403A51373/leethub/tree/master/0802-find-eventual-safe-states) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/2403A51373/leethub/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/2403A51373/leethub/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->

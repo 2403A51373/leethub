@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/2403A51373/leethub/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/2403A51373/leethub/tree/master/0039-combination-sum) |
 | [0053-maximum-subarray](https://github.com/2403A51373/leethub/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/2403A51373/leethub/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/2403A51373/leethub/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/2403A51373/leethub/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/2403A51373/leethub/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/2403A51373/leethub/tree/master/0055-jump-game) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/2403A51373/leethub/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/2403A51373/leethub/tree/master/2697-lexicographically-smallest-palindrome) |
 ## Monotonic Stack
@@ -452,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/2403A51373/leethub/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/2403A51373/leethub/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/2403A51373/leethub/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/2403A51373/leethub/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/2403A51373/leethub/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/2403A51373/leethub/tree/master/0198-house-robber) |

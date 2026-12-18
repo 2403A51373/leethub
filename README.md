@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2073-time-needed-to-buy-tickets](https://github.com/2403A51373/leethub/tree/master/2073-time-needed-to-buy-tickets) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/2403A51373/leethub/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/2403A51373/leethub/tree/master/2319-check-if-matrix-is-x-matrix) |
+| [2332-the-latest-time-to-catch-a-bus](https://github.com/2403A51373/leethub/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [2367-number-of-arithmetic-triplets](https://github.com/2403A51373/leethub/tree/master/2367-number-of-arithmetic-triplets) |
 | [3364-minimum-positive-sum-subarray](https://github.com/2403A51373/leethub/tree/master/3364-minimum-positive-sum-subarray) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/2403A51373/leethub/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0374-guess-number-higher-or-lower](https://github.com/2403A51373/leethub/tree/master/0374-guess-number-higher-or-lower) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/2403A51373/leethub/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/2403A51373/leethub/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [2332-the-latest-time-to-catch-a-bus](https://github.com/2403A51373/leethub/tree/master/2332-the-latest-time-to-catch-a-bus) |
 ## String
 |  |
 | ------- |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/2403A51373/leethub/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2000-reverse-prefix-of-word](https://github.com/2403A51373/leethub/tree/master/2000-reverse-prefix-of-word) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/2403A51373/leethub/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2332-the-latest-time-to-catch-a-bus](https://github.com/2403A51373/leethub/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [2367-number-of-arithmetic-triplets](https://github.com/2403A51373/leethub/tree/master/2367-number-of-arithmetic-triplets) |
 | [2396-strictly-palindromic-number](https://github.com/2403A51373/leethub/tree/master/2396-strictly-palindromic-number) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/2403A51373/leethub/tree/master/2697-lexicographically-smallest-palindrome) |
@@ -189,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1094-car-pooling](https://github.com/2403A51373/leethub/tree/master/1094-car-pooling) |
 | [1710-maximum-units-on-a-truck](https://github.com/2403A51373/leethub/tree/master/1710-maximum-units-on-a-truck) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/2403A51373/leethub/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [2332-the-latest-time-to-catch-a-bus](https://github.com/2403A51373/leethub/tree/master/2332-the-latest-time-to-catch-a-bus) |
 ## Greedy
 |  |
 | ------- |

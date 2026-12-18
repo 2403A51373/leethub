@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/2403A51373/leethub/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/2403A51373/leethub/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0494-target-sum](https://github.com/2403A51373/leethub/tree/master/0494-target-sum) |
+| [0561-array-partition](https://github.com/2403A51373/leethub/tree/master/0561-array-partition) |
 | [0682-baseball-game](https://github.com/2403A51373/leethub/tree/master/0682-baseball-game) |
 | [0695-max-area-of-island](https://github.com/2403A51373/leethub/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/2403A51373/leethub/tree/master/0733-flood-fill) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/2403A51373/leethub/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/2403A51373/leethub/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/2403A51373/leethub/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0561-array-partition](https://github.com/2403A51373/leethub/tree/master/0561-array-partition) |
 | [0905-sort-array-by-parity](https://github.com/2403A51373/leethub/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/2403A51373/leethub/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/2403A51373/leethub/tree/master/0977-squares-of-a-sorted-array) |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/2403A51373/leethub/tree/master/0055-jump-game) |
+| [0561-array-partition](https://github.com/2403A51373/leethub/tree/master/0561-array-partition) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/2403A51373/leethub/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/2403A51373/leethub/tree/master/2697-lexicographically-smallest-palindrome) |
 ## Monotonic Stack
@@ -584,4 +587,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/2403A51373/leethub/tree/master/0802-find-eventual-safe-states) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/2403A51373/leethub/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->

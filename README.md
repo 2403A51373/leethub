@@ -403,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/2403A51373/leethub/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/2403A51373/leethub/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/2403A51373/leethub/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0684-redundant-connection](https://github.com/2403A51373/leethub/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/2403A51373/leethub/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/2403A51373/leethub/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/2403A51373/leethub/tree/master/0797-all-paths-from-source-to-target) |
@@ -434,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/2403A51373/leethub/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0547-number-of-provinces](https://github.com/2403A51373/leethub/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/2403A51373/leethub/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0684-redundant-connection](https://github.com/2403A51373/leethub/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/2403A51373/leethub/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/2403A51373/leethub/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/2403A51373/leethub/tree/master/0797-all-paths-from-source-to-target) |
@@ -449,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/2403A51373/leethub/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/2403A51373/leethub/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/2403A51373/leethub/tree/master/0684-redundant-connection) |
 | [0797-all-paths-from-source-to-target](https://github.com/2403A51373/leethub/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/2403A51373/leethub/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/2403A51373/leethub/tree/master/0841-keys-and-rooms) |
@@ -527,6 +530,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/2403A51373/leethub/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/2403A51373/leethub/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/2403A51373/leethub/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/2403A51373/leethub/tree/master/0695-max-area-of-island) |
 | [1905-count-sub-islands](https://github.com/2403A51373/leethub/tree/master/1905-count-sub-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/2403A51373/leethub/tree/master/1971-find-if-path-exists-in-graph) |

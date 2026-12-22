@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/2403A51373/leethub/tree/master/0039-combination-sum) |
 | [0053-maximum-subarray](https://github.com/2403A51373/leethub/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/2403A51373/leethub/tree/master/0055-jump-game) |
+| [0063-unique-paths-ii](https://github.com/2403A51373/leethub/tree/master/0063-unique-paths-ii) |
 | [0078-subsets](https://github.com/2403A51373/leethub/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/2403A51373/leethub/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/2403A51373/leethub/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/2403A51373/leethub/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/2403A51373/leethub/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/2403A51373/leethub/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/2403A51373/leethub/tree/master/0240-search-a-2d-matrix-ii) |
@@ -478,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/2403A51373/leethub/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/2403A51373/leethub/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/2403A51373/leethub/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/2403A51373/leethub/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/2403A51373/leethub/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/2403A51373/leethub/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/2403A51373/leethub/tree/master/0198-house-robber) |

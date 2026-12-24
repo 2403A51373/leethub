@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/2403A51373/leethub/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/2403A51373/leethub/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/2403A51373/leethub/tree/master/0039-combination-sum) |
+| [0042-trapping-rain-water](https://github.com/2403A51373/leethub/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/2403A51373/leethub/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/2403A51373/leethub/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/2403A51373/leethub/tree/master/0063-unique-paths-ii) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/2403A51373/leethub/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/2403A51373/leethub/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/2403A51373/leethub/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/2403A51373/leethub/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/2403A51373/leethub/tree/master/0144-binary-tree-preorder-traversal) |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/2403A51373/leethub/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/2403A51373/leethub/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/2403A51373/leethub/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/2403A51373/leethub/tree/master/0042-trapping-rain-water) |
 | [0160-intersection-of-two-linked-lists](https://github.com/2403A51373/leethub/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/2403A51373/leethub/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/2403A51373/leethub/tree/master/0283-move-zeroes) |
@@ -211,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/2403A51373/leethub/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/2403A51373/leethub/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/2403A51373/leethub/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/2403A51373/leethub/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -484,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/2403A51373/leethub/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/2403A51373/leethub/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/2403A51373/leethub/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/2403A51373/leethub/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/2403A51373/leethub/tree/master/0062-unique-paths) |

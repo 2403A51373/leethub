@@ -642,4 +642,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/2403A51373/leethub/tree/master/0785-is-graph-bipartite) |
+## Database
+|  |
+| ------- |
+| [0596-classes-with-at-least-5-students](https://github.com/2403A51373/leethub/tree/master/0596-classes-with-at-least-5-students) |
 <!---LeetCode Topics End-->
